@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>レトロゲーム価格高騰ランキング</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><span class="pixel-text">RETRO GAME</span> <span class="highlight">PRICE RANKING</span></h1>
+            <p class="subtitle">価格高騰中のレトロゲーム TOP 10</p>
+        </header>
+
+        <nav class="console-selector">
+            <button class="console-btn active" data-console="famicom">FAMICOM</button>
+            <button class="console-btn" data-console="snes">SUPER FAMICOM</button>
+            <button class="console-btn" data-console="ps1">PLAYSTATION</button>
+        </nav>
+
+        <main id="ranking-list" class="ranking-grid">
+            <!-- Content will be injected by JavaScript -->
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
